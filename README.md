@@ -79,42 +79,43 @@ Saving money loses to instant gratification, so PacPay makes budgeting a game: s
 
 ## Tech Stack
 
-- **AI / ML**
+- **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/RAG-1a1a1a?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Vector_Databases-0467DF?style=flat-square" alt="Vector Databases" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python" alt="TypeScript, JavaScript, Python" />
 </p>
 
 - **Frontend**
 
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,vite" alt="React, Next.js, Tailwind CSS, Three.js, Vite" />
 </p>
 
 - **Backend & Data**
 
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,postgres,firebase" alt="FastAPI, Node.js, Express, Flask, PostgreSQL, Firebase" />
+</p>
+
+- **AI / ML**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="TensorFlow, scikit-learn, OpenCV" />
+  <br>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/RAG-1a1a1a?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Vector_Databases-4B32C3?style=flat-square" alt="Vector Databases" />
 </p>
 
 - **Tools**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vercel" alt="Git, GitHub, Figma, Vercel" />
+  <br>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
