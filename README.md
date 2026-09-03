@@ -25,6 +25,17 @@ I ship production web applications with retrieval, agents, and vision models bui
 
 ## Featured Work
 
+### 🔗 [TRADELINE](https://github.com/workspace220106/SIH-project-) — Bitcoin Transaction Intelligence
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://tradeline-psi.vercel.app)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-1a1a1a?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+An air-gapped forensic workstation for tracing Bitcoin transaction traffic — **zero outbound network path**, everything running in the browser client. Ingests 14 network and blockchain fields per record, resolves entities through multi-input co-spend heuristics with CoinJoin poisoning protection, and builds a temporal 3D entity graph. Six behavioural pattern detectors run alongside an in-process **Isolation Forest** model, diffusing value-weighted risk taint across outputs to generate investigative leads anchored to verifiable graph evidence.
+
 ### 🇮🇳 [Yojana-Sarthi](https://github.com/workspace220106/Yojana-Sarthi) — AI-Powered Government Scheme Discovery
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://yojana-sarthi-sand.vercel.app/)
@@ -53,7 +64,16 @@ A CNN trained on a 29-class ASL dataset to **94%+ validation accuracy**, wired t
 ![Express](https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-Replaced a real business's manual spreadsheet workflow with an end-to-end platform for customer, inventory, and transaction management. Relational PostgreSQL schema across **8 normalised tables**, full CRUD over RESTful Express 5 APIs.
+Replaced a real business's manual spreadsheet workflow with an end-to-end platform for customer, inventory, and transaction management. Relational PostgreSQL schema across **8 normalised tables**, full CRUD over RESTful Express 5 APIs. My most-iterated codebase at **85 commits**.
+
+### 🕹️ [PacPay](https://github.com/workspace220106/PacPay) — Gamified Personal Finance PWA
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
+Saving money loses to instant gratification, so PacPay makes budgeting a game: students earn XP, clear missions, and climb leaderboards against their own spending habits. The AI coach reads rank, XP, and behaviour score to give contextual advice — and **falls back to a local virtual-intelligence model when the cloud uplink drops**, so guidance never goes dark. Rewards redeem in real time through Firestore.
 
 ---
 
