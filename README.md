@@ -25,7 +25,7 @@ I ship production web applications with retrieval, agents, and vision models bui
 
 ## Featured Work
 
-### 🔗 [TRADELINE](https://github.com/workspace220106/SIH-project-) — Bitcoin Transaction Intelligence
+### 🔗 [TRADELINE](https://github.com/rajivagarwal221/SIH-project-) — Bitcoin Transaction Intelligence
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://tradeline-psi.vercel.app)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -36,7 +36,7 @@ I ship production web applications with retrieval, agents, and vision models bui
 
 An air-gapped forensic workstation for tracing Bitcoin transaction traffic — **zero outbound network path**, everything running in the browser client. Ingests 14 network and blockchain fields per record, resolves entities through multi-input co-spend heuristics with CoinJoin poisoning protection, and builds a temporal 3D entity graph. Six behavioural pattern detectors run alongside an in-process **Isolation Forest** model, diffusing value-weighted risk taint across outputs to generate investigative leads anchored to verifiable graph evidence.
 
-### 🇮🇳 [Yojana-Sarthi](https://github.com/workspace220106/Yojana-Sarthi) — AI-Powered Government Scheme Discovery
+### 🇮🇳 [Yojana-Sarthi](https://github.com/rajivagarwal221/Yojana-Sarthi) — AI-Powered Government Scheme Discovery
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://yojana-sarthi-sand.vercel.app/)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
@@ -47,7 +47,7 @@ An air-gapped forensic workstation for tracing Bitcoin transaction traffic — *
 
 Indian citizens lose benefits they qualify for because eligibility rules are buried in unreadable government PDFs. Yojana-Sarthi runs a full RAG pipeline — scraping → chunking → FAISS vector store → Gemini-grounded retrieval — so every eligibility answer traces back to a source document instead of being generated. Ships natural-language scheme search, DBT payout tracking, side-by-side comparison, and a rejection predictor, behind Firebase auth and Firestore.
 
-### 🖐️ [Vocalize](https://github.com/workspace220106/ASL---Vocalize) — Real-Time ASL Recognition
+### 🖐️ [Vocalize](https://github.com/rajivagarwal221/ASL---Vocalize) — Real-Time ASL Recognition
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://asl-sign-recognition-alpha.vercel.app/)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
@@ -57,7 +57,7 @@ Indian citizens lose benefits they qualify for because eligibility rules are bur
 
 A CNN trained on a 29-class ASL dataset to **94%+ validation accuracy**, wired to MediaPipe landmark extraction and OpenCV video processing for **sub-50 ms inference per frame**. Fast enough that signing feels like conversation rather than waiting on a model.
 
-### 📊 [Aakash Enterprises](https://github.com/workspace220106/Aakash-Enterprises) — Sales Management Analytics
+### 📊 [Aakash Enterprises](https://github.com/rajivagarwal221/Aakash-Enterprises) — Sales Management Analytics
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://aakash-enterprises-frontend.vercel.app/)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -66,7 +66,7 @@ A CNN trained on a 29-class ASL dataset to **94%+ validation accuracy**, wired t
 
 Replaced a real business's manual spreadsheet workflow with an end-to-end platform for customer, inventory, and transaction management. Relational PostgreSQL schema across **8 normalised tables**, full CRUD over RESTful Express 5 APIs. My most-iterated codebase at **85 commits**.
 
-### 🕹️ [PacPay](https://github.com/workspace220106/PacPay) — Gamified Personal Finance PWA
+### 🕹️ [PacPay](https://github.com/rajivagarwal221/PacPay) — Gamified Personal Finance PWA
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -124,8 +124,8 @@ Saving money loses to instant gratification, so PacPay makes budgeting a game: s
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=workspace220106&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=workspace220106&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rajivagarwal221&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajivagarwal221&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Top languages" />
 </p>
 
 ---
