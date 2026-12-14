@@ -7,7 +7,7 @@ I build voice-first assistants and software that acts on live inputs, from a spo
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Selected work
+## ⚡ Selected work
 
 ### 🎙️ MONDAY
 
@@ -39,7 +39,7 @@ Wind, gusts, engine lag, sensor delay and noise are all switched on. Classical g
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## More work
+## 🧩 More work
 
 🔗 **TRADELINE** · Offline Bitcoin forensics
 <br />Clusters wallets, runs six laundering-pattern detectors and a 120-tree Isolation Forest, and explains each risk score on a 3D graph, with no network calls. Built solo for the Smart India Hackathon.
@@ -86,29 +86,27 @@ Wind, gusts, engine lag, sensor delay and noise are all switched on. Classical g
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Contributions outside my account
+## 🤝 Contributions
 
-| Repository | What I did | My commits |
-|---|---|---|
-| <img src="https://img.shields.io/badge/Unity-121417?style=flat-square&logo=unity&logoColor=white" alt="Unity" /> [jawaanquizziz/Fracture](https://github.com/jawaanquizziz/Fracture/commits?author=rajivagarwal221) · VALMON, a 2-player Unity 6 creature-catching game | Creature roaming, over-the-shoulder battle camera, battle audio, HUD layout, battle-engine docs | 10 of 29 |
-| <img src="https://img.shields.io/badge/Next.js-121417?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> [jawaanquizziz/ITM_Hackathon_2026_4Hackers](https://github.com/jawaanquizziz/ITM_Hackathon_2026_4Hackers/commits?author=rajivagarwal221) · PacPay at ITM Hackathon 2026 | AI agent manager and the standalone agent planner portal | 6 of 57 |
-| <img src="https://img.shields.io/badge/PyTorch-121417?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" /> [Kevin24156/rocket-land](https://github.com/Kevin24156/rocket-land/commits?author=rajivagarwal221) · the team repo for Rocket-Land | SAC training with a classical safety shield (V20), precision experiments, PPO/SAC evaluation, project restructure and README | 7 of 11 |
+<img src="assets/contrib.svg" width="100%" alt="Contributions. Outside my account: jawaanquizziz/Fracture 10 of 29 commits; jawaanquizziz/ITM_Hackathon_2026_4Hackers 6 of 57; Kevin24156/rocket-land 7 of 11. Built on open source: adewaskar/jarvis (1.1k stars) became MONDAY with 35 of my commits; FujiwaraChoki/supoclip (4.5k stars) became HypoClip." />
+
+**See the commits:** [Fracture](https://github.com/jawaanquizziz/Fracture/commits?author=rajivagarwal221) · [ITM Hackathon PacPay](https://github.com/jawaanquizziz/ITM_Hackathon_2026_4Hackers/commits?author=rajivagarwal221) · [rocket-land](https://github.com/Kevin24156/rocket-land/commits?author=rajivagarwal221) · [MONDAY on jarvis](https://github.com/rajivagarwal221/Agentic-Setup-Monday/commits/main) · [HypoClip on SupoClip](https://github.com/rajivagarwal221/HypoClip)
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Tech stack
+## 🛠️ Tech stack
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack with logos, grouped by layer, each with the number of my public repos that use it. Languages: TypeScript 20, JavaScript 27, Python 10, Kotlin, Dart, C#, PHP, Solidity, GLSL. Frontend: React 22, Tailwind 21, Framer Motion 18, Vite 16, Next.js 10, Zustand 9, TanStack Query, PWA. 3D and games: Three.js 7, React Three Fiber 6, Blender, Unity. Backend and data: Node.js, FastAPI 4, Express 3, Flask, Firebase 8, PostgreSQL 3, Prisma, Drizzle, SQLite, Redis, Docker 3. LLMs and agents: Gemini 5, Claude SDK 3, Groq, Ollama, OpenAI API, LangChain, FAISS, Transformers. ML and control: PyTorch 3, YOLOv11, OpenCV, MediaPipe, scikit-learn, TensorFlow, MuJoCo, Gymnasium, Stable-Baselines3, NumPy 6. Ship and test: Vitest 5, Playwright, Git, GitHub, Vercel, Figma, Razorpay." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Where my commits went
+## 📈 Where my commits went
 
 <img src="assets/activity.svg" width="100%" alt="722 commits across 39 repos from March to December 2026, 102 active days, best streak 6 days, 3 outside repos. Busiest month November with 183 commits. Most commits: Aahar-Kitchen-System 104, Aakash-Enterprises 83, Yojana-Sarthi 67, AI-EXPO-Hackathon 60, Personal-Portfolio 45, Rocket-Land 40." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Experience
+## 💼 Experience
 
 <img src="assets/timeline.svg" width="100%" alt="Experience timeline from May 2025 to now: Web Developer Intern at ONJI, NSS Volunteer, Finance and Sponsorship Head at Agnel Cyber Cell, AI Intern at Interacto AI, Scrum Master at ONJI, Joint Technical Head of the AI and DL Club, Full-stack Intern at AwakenIQ, Program Committee Head at IEEE FCRIT, ML Intern at FlyRank AI, and Chief Operating Officer at ONJI." />
 
@@ -138,13 +136,13 @@ Wind, gusts, engine lag, sensor delay and noise are all switched on. Classical g
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Leadership
+## 🎖️ Leadership
 
 **Program Committee Head**, IEEE FCRIT · **Joint Technical Head**, AI & Deep Learning Club, FCRIT (built the site for Hack on Track 2026, a 24-hour national hackathon) · **Finance & Sponsorship Head**, Agnel Cyber Cell · **NSS Volunteer**, FCRIT
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Let's talk
+## 📬 Let's talk
 
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-3CC8DA?style=for-the-badge&labelColor=121417" alt="Status: open to internships" />
 

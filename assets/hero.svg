@@ -4,13 +4,12 @@
 @media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#F5F2EA;--mute:#F5F2EA99;--faint:#F5F2EA12;--line:#F5F2EA26;--tile:#1B1E22;--cy:#3CC8DA;--am:#F0A23B}}
 .bg{fill:var(--bg)} .fg{fill:var(--fg)} .mute{fill:var(--mute)}
 .serif{font-family:IS,Georgia,serif} .mono{font-family:FM,ui-monospace,monospace;letter-spacing:.08em}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
 .wv{transform-box:fill-box;transform-origin:center;animation:wv 1.6s ease-in-out infinite}
 @keyframes wv{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
 .dot{animation:dt 1.2s ease-in-out infinite}
 @keyframes dt{0%,100%{opacity:.15}50%{opacity:1}}
-.fl{stroke-dasharray:100;stroke-dashoffset:100;animation:fl 3.3s cubic-bezier(.4,0,.2,1) infinite}
+.fl{stroke-dasharray:100;animation:fl 3.3s cubic-bezier(.4,0,.2,1) infinite}
 @keyframes fl{0%{stroke-dashoffset:100;opacity:1}70%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:.15}}
 .brk{animation:bk 2.2s ease-in-out infinite}
 @keyframes bk{0%,100%{opacity:1}50%{opacity:.35}}

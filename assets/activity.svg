@@ -4,11 +4,10 @@
 @media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#F5F2EA;--mute:#F5F2EA99;--faint:#F5F2EA12;--line:#F5F2EA26;--tile:#1B1E22;--cy:#3CC8DA;--am:#F0A23B}}
 .bg{fill:var(--bg)} .fg{fill:var(--fg)} .mute{fill:var(--mute)}
 .serif{font-family:IS,Georgia,serif} .mono{font-family:FM,ui-monospace,monospace;letter-spacing:.08em}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 
 .bar{transform-box:fill-box;transform-origin:bottom;animation:grow 6s cubic-bezier(.2,.8,.2,1) infinite}
 @keyframes grow{0%{transform:scaleY(0)}18%{transform:scaleY(1)}88%{transform:scaleY(1)}100%{transform:scaleY(0)}}
-.tip{animation:tip 6s ease infinite;opacity:0}
+.tip{animation:tip 6s ease infinite}
 @keyframes tip{0%,12%{opacity:0}22%,86%{opacity:1}96%,100%{opacity:0}}
 .hb{transform-box:fill-box;transform-origin:left;animation:hb 6s cubic-bezier(.2,.8,.2,1) infinite}
 @keyframes hb{0%{transform:scaleX(0)}20%{transform:scaleX(1)}88%{transform:scaleX(1)}100%{transform:scaleX(0)}}
