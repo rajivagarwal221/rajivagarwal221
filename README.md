@@ -38,12 +38,23 @@ Wind, gusts, engine lag, sensor delay and noise are all switched on. Classical g
 
 <br />
 
-### Also: TRADELINE
+## More work
 
-An offline Bitcoin forensics workstation that clusters wallets, runs six laundering-pattern detectors and a 120-tree Isolation Forest, and explains each risk score on a 3D graph. It makes no network calls. Built solo for the Smart India Hackathon.
+**TRADELINE** · Offline Bitcoin forensics
+<br />Clusters wallets, runs six laundering-pattern detectors and a 120-tree Isolation Forest, and explains each risk score on a 3D graph, with no network calls. Built solo for the Smart India Hackathon.
+<br />[Open the demo](https://tradeline-psi.vercel.app/) · [Code](https://github.com/rajivagarwal221/SIH-project-) · <sub>TypeScript · React · Three.js</sub>
 
-**[Open the TRADELINE demo →](https://tradeline-psi.vercel.app/)** · [Code](https://github.com/rajivagarwal221/SIH-project-)
-<br /><sub>TypeScript · React · Three.js</sub>
+**AHAAR** · Computer vision for the kitchen
+<br />Photograph your fridge: a YOLOv11 detector trained on 107 Indian pantry classes finds the ingredients, then 450 recipes are ranked against your pantry and each family member's health. Offline PWA in 10 Indian languages, built by a team of three.
+<br />[Open the app](https://aahar-six.vercel.app/) · [Code](https://github.com/rajivagarwal221/Aahar-Kitchen-System) · <sub>YOLOv11 · FastAPI · React · PWA</sub>
+
+**Yojana-Sarthi** · RAG for government schemes
+<br />Answers eligibility questions about 85 Maharashtra welfare schemes in English, Hindi and Marathi, with each answer citing its source documents. The pipeline scrapes, chunks, embeds into FAISS and grounds Gemini. Solo build, 66 commits.
+<br />[Open the portal](https://yojana-sarthi-sand.vercel.app/) · [Code](https://github.com/rajivagarwal221/Yojana-Sarthi) · <sub>FastAPI · FAISS · Gemini · React</sub>
+
+**Aakash Enterprises** · Client POS and inventory
+<br />Replaced a beverage distributor's spreadsheets with checkout, stock, customer credit and revenue reports. One OpenAPI spec generates the typed client hooks. I wrote 83 of 84 commits.
+<br />[Open the app](https://aakash-enterprises-frontend.vercel.app/) · [Code](https://github.com/rajivagarwal221/Aakash-Enterprises) · <sub>Express 5 · PostgreSQL · Drizzle · OpenAPI</sub>
 
 <br />
 
