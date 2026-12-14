@@ -102,6 +102,11 @@ Wind, gusts, engine lag, sensor delay and noise are all switched on. Classical g
 
 ## 📈 Where my commits went
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajivagarwal221/rajivagarwal221/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/rajivagarwal221/rajivagarwal221/output/snake-light.svg" width="100%" alt="My GitHub contribution graph, animated: a snake moves across the grid eating each day's contributions. Regenerated every 12 hours." />
+</picture>
+
 <img src="assets/activity.svg" width="100%" alt="722 commits across 39 repos from March to December 2026, 102 active days, best streak 6 days, 3 outside repos. Busiest month November with 183 commits. Most commits: Aahar-Kitchen-System 104, Aakash-Enterprises 83, Yojana-Sarthi 67, AI-EXPO-Hackathon 60, Personal-Portfolio 45, Rocket-Land 40." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
